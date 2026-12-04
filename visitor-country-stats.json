@@ -1,15 +1,15 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-02T17:38:18.946Z",
+  "updatedAt": "2026-12-04T10:22:38.523Z",
   "since": "2026-08-31T00:00:00Z",
-  "japan": 2225,
-  "international": 45,
+  "japan": 2257,
+  "international": 47,
   "unknown": 0,
   "topCountries": [
     {
       "code": "JP",
       "name": "Japan",
-      "count": 2225
+      "count": 2257
     },
     {
       "code": "US",
@@ -42,6 +42,11 @@
       "count": 3
     },
     {
+      "code": "BR",
+      "name": "Brazil",
+      "count": 1
+    },
+    {
       "code": "CA",
       "name": "Canada",
       "count": 1
@@ -49,11 +54,6 @@
     {
       "code": "CL",
       "name": "Chile",
-      "count": 1
-    },
-    {
-      "code": "EG",
-      "name": "Egypt",
       "count": 1
     }
   ]
