@@ -1,15 +1,15 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-17T21:23:16.296Z",
+  "updatedAt": "2026-12-18T00:52:27.086Z",
   "since": "2026-08-31T00:00:00Z",
-  "japan": 2431,
+  "japan": 2436,
   "international": 52,
   "unknown": 0,
   "topCountries": [
     {
       "code": "JP",
       "name": "Japan",
-      "count": 2431
+      "count": 2436
     },
     {
       "code": "US",
