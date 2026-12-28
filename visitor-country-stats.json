@@ -1,15 +1,15 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-27T23:00:20.773Z",
+  "updatedAt": "2026-12-28T02:59:35.920Z",
   "since": "2026-08-31T00:00:00Z",
-  "japan": 2530,
-  "international": 63,
+  "japan": 2535,
+  "international": 64,
   "unknown": 0,
   "topCountries": [
     {
       "code": "JP",
       "name": "Japan",
-      "count": 2530
+      "count": 2535
     },
     {
       "code": "US",
@@ -22,14 +22,14 @@
       "count": 7
     },
     {
-      "code": "GB",
-      "name": "United Kingdom",
+      "code": "KR",
+      "name": "South Korea",
       "count": 6
     },
     {
-      "code": "KR",
-      "name": "South Korea",
-      "count": 5
+      "code": "GB",
+      "name": "United Kingdom",
+      "count": 6
     },
     {
       "code": "IN",
